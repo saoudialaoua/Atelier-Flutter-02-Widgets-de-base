@@ -29,6 +29,17 @@ class MainApp extends StatelessWidget {
                 ),
               ),
               Text('mon projet flutter'),
+              Stack(
+                alignment: Alignment.center,
+                children: [
+                  Container(width: 200, height: 200, color: Colors.blue[100]),
+                  Icon(Icons.star, size: 100, color: Colors.amber),
+                  Text(
+                    "superpose",
+                    style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+                  ),
+                ],
+              ),
             ],
           ),
         ),
