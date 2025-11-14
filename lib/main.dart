@@ -17,10 +17,10 @@ class MainApp extends StatelessWidget {
               Text('hello world'),
               Text('welcome to flutter'),
               Container(
-                margin: EdgeInsets.all(20),
-                padding: EdgeInsets.all(16),
+                margin: EdgeInsets.all(32),
+                padding: EdgeInsets.all(22),
                 decoration: BoxDecoration(
-                  color: Colors.blueAccent,
+                  color: Colors.redAccent,
                   borderRadius: BorderRadius.circular(12),
                 ),
                 child: Text(
@@ -30,7 +30,7 @@ class MainApp extends StatelessWidget {
               ),
               Text('mon projet flutter'),
               Stack(
-                alignment: Alignment.center,
+                alignment: Alignment.topRight,
                 children: [
                   Container(width: 200, height: 200, color: Colors.blue[100]),
                   Icon(Icons.star, size: 100, color: Colors.amber),
@@ -51,8 +51,8 @@ class MainApp extends StatelessWidget {
                 ],
               ),
               Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                crossAxisAlignment: CrossAxisAlignment.center,
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text('titre principal', style: TextStyle(fontSize: 30)),
                   SizedBox(height: 20),
