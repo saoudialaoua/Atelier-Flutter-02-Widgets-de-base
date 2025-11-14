@@ -14,7 +14,7 @@ class MainApp extends StatelessWidget {
         body: Center(
           child: Text('Hello World!'),
           child: Column(
-            children: [Text('Hello World!'), Text('welcome to flutter!')],
+            children: [Text('hello world'), Text('welcome to flutter')],
           ),
         ),
       ),
